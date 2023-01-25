@@ -21,7 +21,7 @@
 * #### [[POST] 댓글 좋아요](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%92-%EB%8C%93%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94)
 * #### [[PATCH] 댓글 수정](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%92-%5BPATCH%5D-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
 * #### [[DELETE] 댓글 삭제](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%92-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
-* #### [[DELETE] 댓글 좋아요 취소]
+* #### [[DELETE] 댓글 좋아요 취소](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%92-%EB%8C%93%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
 
 ## 📗 위시리스트
 * #### [[POST] 위시리스트 추가]
