@@ -9,11 +9,11 @@
 
 ## 📙 게시글
 
-## 📒 팔로우
+## 📒 댓글
+* #### [[POST] 댓글 등록](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%92-%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D)
 
 ## 📗 위시리스트
 
-## 📘 댓글
-* #### [[POST] 댓글 등록](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%5BPOST%5D-%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D)
+## 📘 팔로우
 
 ## 📚 ???
