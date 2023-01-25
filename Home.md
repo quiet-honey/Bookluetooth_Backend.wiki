@@ -9,7 +9,7 @@
 * #### [[DELETE] 회원 탈퇴](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%95-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 
 ## 📙 리뷰
-* #### [[POST] 리뷰 등록]
+* #### [[POST] 리뷰 등록](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-%EB%93%B1%EB%A1%9D)
 * #### [[POST] 리뷰 좋아요]
 * #### [[GET] 리뷰 조회]
 * #### [[PATCH] 리뷰 수정]
