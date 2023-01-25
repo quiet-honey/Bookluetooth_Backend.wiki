@@ -3,7 +3,7 @@
 ### Welcome to Bookluetooth API WIKI!
 
 ## 📕 사용자
-* #### [[GET] 회원 정보 가져오기](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%95-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+* #### [[GET] 회원 정보 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%95-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 * #### [[PATCH] 회원 이름 수정](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%95-%ED%9A%8C%EC%9B%90-%EC%9D%B4%EB%A6%84-%EC%88%98%EC%A0%95)
 
 ## 📙 게시글
