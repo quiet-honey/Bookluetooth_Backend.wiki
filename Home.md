@@ -14,7 +14,7 @@
 * #### [[GET] 리뷰 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-%EC%A1%B0%ED%9A%8C)
 * #### [[PATCH] 리뷰 수정](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-%EB%93%B1%EB%A1%9D)
 * #### [[DELETE] 리뷰 삭제]()
-* #### [[DELETE] 리뷰 좋아요 취소]()
+* #### [[DELETE] 리뷰 좋아요 취소](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
 
 ## 📒 댓글
 * #### [[POST] 댓글 등록](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%92-%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D)
