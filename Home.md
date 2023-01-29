@@ -25,16 +25,16 @@
 * #### [[DELETE] 댓글 좋아요 취소](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%92-%EB%8C%93%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
 
 ## 📗 위시리스트
-* #### [[POST] 위시리스트 추가]
-* #### [[GET] 위시리스트 조회]
-* #### [[DELETE] 위시리스트 삭제]
+* #### [[POST] 위시리스트 추가](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%97-%EC%9C%84%EC%8B%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EA%B0%80)
+* #### [[GET] 위시리스트 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%97-%EC%9C%84%EC%8B%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+* #### [[DELETE] 위시리스트 삭제](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%97-%EC%9C%84%EC%8B%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C)
 
 ## 📘 팔로우
-* #### [[POST] 팔로우 맺기]
-* #### [[GET] 팔로워 조회]
-* #### [[GET] 팔로이 조회]
-* #### [[DELETE] 팔로우 끊기]
+* #### [[POST] 팔로우 맺기](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%98-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EB%A7%BA%EA%B8%B0)
+* #### [[GET] 팔로워 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%98-%ED%8C%94%EB%A1%9C%EC%9B%8C-%EC%A1%B0%ED%9A%8C)
+* #### [[GET] 팔로이 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%98-%ED%8C%94%EB%A1%9C%EC%9D%B4-%EC%A1%B0%ED%9A%8C)
+* #### [[DELETE] 팔로우 끊기](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%98-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EB%81%8A%EA%B8%B0)
 
 ## 📚 책 검색
-* #### [[GET] 저자로 책 검색]
-* #### [[GET] 표제로 책 검색]
+* #### [[GET] 저자로 책 검색](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%9A-%EC%A0%80%EC%9E%90%EB%A1%9C-%EC%B1%85-%EA%B2%80%EC%83%89)
+* #### [[GET] 표제로 책 검색](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%9A-%ED%91%9C%EC%A0%9C%EB%A1%9C-%EC%B1%85-%EA%B2%80%EC%83%89)
