@@ -1,6 +1,6 @@
 |메소드|경로|설명|
 |------|---|---|
-|GET|/review/:userid|리뷰 조회|
+|GET|/review/:reviewid|리뷰 ID로 리뷰 조회|
 
 ## Request Header
 <pre>
