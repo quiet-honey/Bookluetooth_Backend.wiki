@@ -36,6 +36,6 @@
 <pre>
 <code>{
     "status": 400,
-    "message": "존재하지 않는 사용자 아이디"
+    "message": "Internal Server Error"
 }</code>
 </pre>
