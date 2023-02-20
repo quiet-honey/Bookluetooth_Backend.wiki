@@ -11,6 +11,7 @@
 ## 📙 리뷰
 * #### [[POST] 리뷰 등록](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-%EB%93%B1%EB%A1%9D)
 * #### [[POST] 리뷰 좋아요](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-%EC%A2%8B%EC%95%84%EC%9A%94)
+* #### [[GET] 내 리뷰 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%82%B4-%EB%A6%AC%EB%B7%B0-%EC%A1%B0%ED%9A%8C)
 * #### [[GET] 리뷰 ID로 리뷰 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-ID%EB%A1%9C-%EB%A6%AC%EB%B7%B0-%EC%A1%B0%ED%9A%8C)
 * #### [[GET] 사용자 ID로 리뷰 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EC%82%AC%EC%9A%A9%EC%9E%90-ID%EB%A1%9C-%EB%A6%AC%EB%B7%B0-%EC%A1%B0%ED%9A%8C)
 * #### [[GET] 리뷰 좋아요 조회](https://github.com/quiet-honey/Bookluetooth_Backend/wiki/%F0%9F%93%99-%EB%A6%AC%EB%B7%B0-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%A1%B0%ED%9A%8C)
